@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script> -->
+
+
+
+<style>
+
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    width: 100%;
+}
+nav{
+    /* background-color: #32462f; */
+    box-shadow: rgba(255, 255, 255, 0.1) 0px 1px 1px 0px inset, rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+    overflow: hidden;
+    padding: 15px;
+}
+nav a{
+    float: left;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 20px;
+    color: black;
+}
+.demo a{
+    float: left;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 14px 20px;
+    color: black;
+}
+.nav-left a{
+    font-weight: bold;
+    font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+    margin-top: 15px;
+}
+.nav-left a:hover{
+    color: green;
+}
+.nav-right a{
+    float: right;
+    font-weight: bold;
+    font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+.nav-right a:hover{
+    color: green;
+}
+.nav-right button:hover{
+    opacity: 0.4;
+    cursor: pointer;
+}
+a,button{
+    padding: 20px;
+}
+button{
+    padding: 10px;
+    border-radius: 30px;
+}
+/* .row{
+    position: fixed;
+} */
+.row .ex ul,li{
+    display: inline-block;
+    padding: 10px;
+
+} 
+.ex ul{
+    font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-size: 12px;
+    margin: 0px 5px 3px 90px;
+    cursor: pointer;
+}
+.par{
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    display: flex;
+}
+.par .child1 li{
+    color: #00000094;
+    font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+}
+.sub div{
+    display: flex;
+    font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+    /* justify-content: space-evenly; */
+}
+.sub img{
+    margin-left: 30px;
+}
+.sub p{
+    margin-left: 10px;
+    width: 140px;
+    text-align: justify;
+    margin-top: 30px;
+    margin-right: 70px;
+}
+.par .child2 .sub div p{
+    text-align:right;
+}
+.bar{
+    display: flex;
+    justify-content: space-evenly;
+    height: 400px;
+    width: 100%;
+    /* background-color: beige; */
+    padding: 20px 0px;
+}
+.one, .two, .three, .four, .five{
+    height: 200px;
+    width: 200px;
+    font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    /* background-color: #32472f; */
+}
+.bar h2{
+    color: #000000DE;
+    font-size: 20px;
+}
+.bar ul li{
+    color: #00000094;
+    margin-top: 10px;
+    /* font-size: 15px; */
+}
+.bar ul li:hover{
+    color: black;
+    cursor: pointer;
+}
+.logo{
+    display: flex;
+    margin: 30px;
+}
+.logo div {
+  
+    /* height: 30px;
+    width: 60px;
+    margin: 5px; */
+    margin: 0px 5px;
+}
+.logo i{
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 50%;
+    font-size: 20px;
+
+}
+.logo div:hover{
+    border-radius: 0%;
+    background-color: darkgray;
+    cursor: pointer;
+}
+.line{
+    font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;
+    margin-left: 40px;
+}
+.line span:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+footer {
+    margin: 30px 0px 0px 38px;
+    height: 80px;
+    /* width: 100%; */
+    /* background-color:#5f4633; */
+    color: #00000094;
+    font-size: 16px;
+    font-weight: 400;
+}
+.par{
+    padding-bottom: 30px;
+}
+/* .location{
+    height: 200px;
+    background-color: #32462f;
+    color: white;
+    font-family:SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif ;
+} */
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="demo">
+            <a href=""><img src="./assert/logoo.jpeg" style="height: 50px; width: 50px; border-radius: 50%;"></a>
+            <div class="nav-left">
+            <a href="./index.html">MENU</a>
+            <a href="./rewards.html">REWARDS</a>
+            <a href="./gift.html">GIFT CARDS</a>
+        </div>
+        <div class="nav-right">
+        <a href=""><button>Join now</button></a>
+        <a href=""><button>Sign in</button></a>
+        <a style="margin-top: 10px;"><i class="fa-solid fa-location-dot"></i>Find a store</a>
+        </div>
+    </nav>
+
+    <div class="row">
+    <div class="ex">
+    <ul>
+        <li style="text-decoration: underline;">Menu</li>
+        <li>Featured</li>
+        <li>Previous</li>
+        <li>Favorites</li>
+    </ul>
+    </div>
+    </div>
+
+    <div class="par">
+        <div class="child1" style="margin-left: 100px; margin-top: 20px;">
+            <ul>
+                <li style="color: black;"><b>Drinks</b></li> <br>
+                <li>Protein Beverages</li> <br>
+                <li>Hot Coffee</li> <br>
+                <li>Cold Coffee</li> <br>
+                <li>Hot Tea</li> <br>
+                <li>Cold Tea</li> <br>
+                <li>Refreshers</li> <br>
+                <li>Frappuccino® <br>Blended Beverages</li> <br>
+                <li>Hot Chocolate,  <br>Lemonade & More</li> <br> 
+                <li>Bottled Beverages</li> <br>
+                <li style="color: black;"><b>Food</b></li> <br>
+                <li>Breakfast</li> <br>
+                <li>Bakery</li> <br>
+                <li>Treats</li> <br>
+                <li>Lunch</li> <br>
+                <li>Snacks</li> <br>
+                <li style="color: black;"><b>At Home Coffee</b></li> <br>
+                <li>Whole Bean</li> <br>
+                <li>Starbucks VIA® Instant</li> <br>
+                <li>Shopping Bag</li>
+            </ul>
+            
+        </div>
+
+        <div class="child2" style="margin-left: 50px;">
+            <div class="sub" style="font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;">
+                <h3 style="padding-top: 30px;">Menu</h3>
+                <br> <br> <br>
+                <h3>Drinks</h3><br>
+                <br> <br>
+
+            </div>
+            <hr> <br>
+            <div class="sub">
+                <div>
+                    <img src="./assert/protein.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Protein Beverages</p> <br> <br>
+                    <img src="./assert/hot coffee.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Hot Coffee</p>
+
+                </div>
+                <br> <br>
+                 <div>
+                    <img src="./assert/cold coffee.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Cold Coffee</p>
+                    <img src="./assert/hot tea.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Hot Tea</p>
+
+                </div>
+                <br> <br>
+                <div>
+                    <img src="./assert/cold tea.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Cold Tea</p>
+                    <img src="./assert/refreshers.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Refreshers</p>
+
+                </div>
+                <br> <br>
+                <div>
+                    <img src="./assert/Oreo Mud Frappuccinos 🍫🍪.jpeg" height="100" width="100" style="border-radius: 50%;"alt=""> <p>Frappuccino® Blended Beverages</p>
+                    <img src="./assert/Thick Hot Chocolate.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Hot Chocolate, Lemonade & More</p>
+
+                </div>
+                <br> <br>
+                <div>
+                    <img src="./assert/bottles.jpeg" height="100" width="100"style="border-radius: 50%;" alt=""> <p>Bottled Beverages</p>
+                </div>
+                <br>
+
+                
+
+            </div>
+
+            <div class="sub" style= "font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;">
+                <h3>Food</h3><br>
+                <hr>
+                <br> <br>
+                <div>
+                    <img src="./assert/breakfast.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Breakfast</p>
+                    <img src="./assert/bakery.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Bakery</p>
+                </div>
+                <br><br>
+                <div>
+                    <img src="./assert/treats.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Treats</p>
+                    <img src="./assert/lunch (2).jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Lunch</p>
+                </div>
+                <br><br>
+
+                <div>
+                    <img src="./assert/snacks.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Snacks</p>
+                </div>
+
+            </div>
+            <br><br>
+
+            <div class="sub" style="font-family: SoDoSans, Helvetica Neue, Helvetica, Arial, sans-serif;">
+                <h3>At Home Coffee</h3><br>
+                <hr> <br><br>
+                <div>
+                    <img src="./assert/bean.jpeg" height="100" width="100" style="border-radius: 50%; background-color: green;" alt=""> <p>Whole Bean</p>
+                    <img src="./assert/Starbucks VIA Instant.jpeg" height="100" width="100" style="border-radius: 50%; background-color: green;" alt=""> <p>Starbucks® VIA Instant</p>
+                </div>
+                <br><br>
+                <div>
+                    <img src="./assert/bag.jpeg" height="100" width="100" style="border-radius: 50%;" alt=""> <p>Shopping Bag</p>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+    <br><br>
+    <hr>
+
+    <div class="bar">
+            <div class="one">
+                <h2>About Us</h2><br>
+                <ul type="none">
+                    <li>Our Company</li> <br>
+                    <li>Our coffee</li> <br>
+                    <li>About Starbucks</li> <br>
+                    <li>Starbucks Archive</li> <br>
+                    <li>Investor Relations</li> <br>
+                    <li>Customer Service</li> <br>
+                    <li>Contact Us</li> <br>
+                </ul>
+            </div>
+            <div class="two">
+                <h2>Careers</h2> <br>
+                <ul type="none">
+                    <li>Culture and Values</li> <br>
+                    <li>Belonging at starbucks</li> <br>
+                    <li>College Achievement Plan</li> <br>
+                    <li>Alumni Community</li> <br>
+                    <li>U.S.Careers</li> <br>
+                    <li>International Careers</li> <br>
+                </ul>
+            </div>
+            <div class="three">
+                <h2>Social Impact</h2> <br>
+                <ul type="none">
+                    <li>Communities</li> <br>
+                    <li>Starbucks Foundation</li><br>
+                    <li>Sustainability</li><br>
+                    <li>Environmental and Social Impact Reporting</li><br>
+                </ul>
+            </div>
+            <div class="four">
+                <h2>For Business Partners</h2><br>
+                <ul type="none">
+                    <li>Landlord Support Center</li><br>    
+                    <li>Suppliers</li><br>
+                    <li>Cooperate Gift Card Sales</li><br>
+                    <li>Office and Foodservice Coffee</li><br>
+                </ul>
+            </div>
+            <div class="five">
+                <h2>Order and Pick Up</h2><br>
+                <ul type="none">
+                    <li>Order on the App</li><br>
+                    <li>Order on the Web</li><br>
+                    <li>Delivery</li><br>
+                    <li>Order and PickUp Options</li><br>
+                    <li>Explore and Find Coffee for Home</li><br>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="logo">
+            <div>
+            <i class="fa-brands fa-spotify"></i>
+            </div>
+            <div>
+            <i class="fa-brands fa-facebook"></i>
+            </div>
+            <div>
+            <i class="fa-brands fa-pinterest"></i>
+            </div>
+            <div>
+            <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div>
+            <i class="fa-brands fa-youtube"></i>
+            </div>
+            <div>
+            <i class="fa-solid fa-xmark"></i>
+            </div>
+        </div>
+
+        <div class="line">
+            <span>Privacy Notice</span> <br> <br>
+            <span>Consumer Health Privacy Notice</span> <br> <br>
+            <span>Terms of Use</span> <br> <br>
+            <span>Do Not Sell or Share My Personal Information</span> <br> <br>
+            <span>CA Supply Chain Act </span> <br> <br>
+            <span>Accessibility</span> <br> <br>
+            <span>Cookie Preferences</span>
+
+        </div>
+
+        <footer>
+            <p>© 2025 Starbucks Coffee Company. All rights reserved.</p>
+        </footer>
+
+        <!-- <div class="location">
+            <select>
+            <select class="form-select my-2" >
+            <option value="">--------select--------</option>
+            <option value="Student">Student</option>
+            <option value="Employee">Self-Employeed</option>
+            <option value="Home">HomeMaker</option>
+            <option value="Business">Business</option>
+            </select>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div> -->
+
+    
+</body>
+</html>
